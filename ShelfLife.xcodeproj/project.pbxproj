@@ -1,0 +1,213 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		5E1F00000000000000000012 = {isa = PBXBuildFile; productRef = 5E1F00000000000000000011; };
+		5E1F00000000000000000004 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShelfLife.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E1F00000000000000000005 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ShelfLife;
+			sourceTree = "<group>";
+		};
+		5E1F00000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				5E1F00000000000000000005,
+				5E1F00000000000000000003,
+			);
+			sourceTree = "<group>";
+		};
+		5E1F00000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				5E1F00000000000000000004,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5E1F00000000000000000007 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E1F00000000000000000008 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E1F00000000000000000012,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E1F00000000000000000009 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E1F00000000000000000006 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5E1F0000000000000000000B;
+			buildPhases = (
+				5E1F00000000000000000007,
+				5E1F00000000000000000008,
+				5E1F00000000000000000009,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5E1F00000000000000000005,
+			);
+			name = ShelfLife;
+			packageProductDependencies = (
+				5E1F00000000000000000011,
+			);
+			productName = ShelfLife;
+			productReference = 5E1F00000000000000000004;
+			productType = "com.apple.product-type.application";
+		};
+		5E1F00000000000000000001 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 5E1F0000000000000000000A;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = 5E1F00000000000000000002;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5E1F00000000000000000010,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5E1F00000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5E1F00000000000000000006,
+			);
+		};
+		5E1F0000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5E1F0000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5E1F0000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "保质期";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍摄食品包装上的日期，照片只保存在本机。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ShelfLife;
+				PRODUCT_MODULE_NAME = ShelfLifeMain;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5E1F0000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "保质期";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍摄食品包装上的日期，照片只保存在本机。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ShelfLife;
+				PRODUCT_MODULE_NAME = ShelfLifeMain;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5E1F0000000000000000000A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E1F0000000000000000000C,
+				5E1F0000000000000000000D,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5E1F0000000000000000000B = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E1F0000000000000000000E,
+				5E1F0000000000000000000F,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5E1F00000000000000000010 = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ShelfLifeCore;
+		};
+		5E1F00000000000000000011 = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ShelfLifeCore;
+		};
+	};
+	rootObject = 5E1F00000000000000000001;
+}

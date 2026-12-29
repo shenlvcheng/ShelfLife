@@ -1,0 +1,24 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      # Xcode 27 不再支持 iOS 14，固定用已安装的最新 Xcode 26。
+      - name: 选择 Xcode 26
+        run: |
+          app=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          sudo xcode-select -s "$app"
+          xcodebuild -version
+      - name: 核心逻辑测试
+        run: swift test --package-path ShelfLifeCore
+      - name: 编译 App
+        run: >
+          xcodebuild build -project ShelfLife.xcodeproj -scheme ShelfLife
+          -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO
